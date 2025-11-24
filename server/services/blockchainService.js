@@ -117,9 +117,9 @@ class BlockchainService {
       return {
         certificateId: certificate[0],
         studentName: certificate[1],
-        courseName: certificate[4],
+        courseName: certificate[2],
         completionDate: new Date(parseInt(certificate[3]) * 1000),
-        certificateHash: certificate[2],
+        certificateHash: certificate[4],
         issuer: certificate[5],
         exists: certificate[6]
       };

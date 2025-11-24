@@ -126,9 +126,9 @@ contract CertificateRegistry {
         return (
             cert.certificateId,
             cert.studentName,
-            cert.certificateHash,
-            cert.completionDate,
             cert.courseName,
+            cert.completionDate,
+            cert.certificateHash,
             cert.issuer,
             cert.exists
         );
